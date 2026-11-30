@@ -15,7 +15,7 @@ from collections import defaultdict
 MAIN_URL = "https://www.criterion.com/closet-picks/search"
 OUTPUT_FILE = "docs/closet_picks.csv"
 STATE_FILE = "scrape_state.json"
-CONCURRENCY = 2
+CONCURRENCY = 1
 LIMIT = None # Set to an integer for testing, None for full run
 
 # Full Director Mappings from the original script
